@@ -3,9 +3,10 @@ A shitty way for .fur TLDs to sorta work
 
 How to get it to work
 
-set up DNSmasq to redirect all .fur TLDs to a local server (Raspberry Pi, Mini PC, etc.) running nginx
-
-set the nginx to the index.html in the root of this repo
+set up DNSmasq to redirect all .fur TLDs to a local server(Raspberry Pi, Mini PC, etc.) running nginx
+example DNSmasq config "address=/test/192.168.1.x"
+(just figure out how to do it yourself)
+set the nginx website to the index.html in the root of this repo
 
 how it works
 The index.html checks the current URL by window.location.hostname
