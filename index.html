@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Welcome to nginx!</title>
+<title>Fur TLDs/title>
 <style>
 html { color-scheme: light dark; }
 body { width: 35em; margin: 0 auto;
@@ -23,6 +23,6 @@ if (window.location.hostname.includes("github")) {
   url = window.location.hostname.split(".fur");
   document.getElementById("iframe").src = "https://zaffox.github.io/FurTLD/webpages/" + url[0] + "/index.html";
 }
-alert(url[0]);
+document.title = url[0] + "'s page";
 </script>
 </html>
