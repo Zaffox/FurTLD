@@ -18,11 +18,11 @@ font-family: Tahoma, Verdana, Arial, sans-serif; }
 </body>
 <script>
 if (window.location.hostname.includes("github")) {
-    alert("doing it wrong");
+  alert("doing it wrong");
+} else {
+  url = window.location.hostname.split(".fur");
+  document.getElementById("iframe").src = "https://zaffox.github.io/FurTLD/webpages/" + url[0] + "/index.html";
 }
-url = window.location.hostname.split(".fur");
 alert(url[0]);
-
-
 </script>
 </html>
